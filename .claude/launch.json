@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "melloleaf-website",
+      "runtimeExecutable": "/bin/bash",
+      "runtimeArgs": ["-c", "export PATH=$PATH:/opt/homebrew/bin && cd /Users/muameen/Documents/GitHub/melloleaf/melloleaf-website && npm run dev"],
+      "port": 3000,
+      "autoPort": true
+    }
+  ]
+}
